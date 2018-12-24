@@ -13,3 +13,5 @@
   * Resource could not be stopped (1206)
   * Resource is invalid state (1207)
   * Resource is unexpected state (1208)
+* Datasource Errors (2001-2999)
+  * JNDI name is already in use (2001)
