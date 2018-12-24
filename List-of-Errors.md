@@ -8,7 +8,7 @@
   * Resource already exists (1201)
   * Resource does not exist (1202)
   * Resource already started (1203)
-  * Resource could not be started (1124)
+  * Resource could not be started (1204)
   * Resource already stopped (1205)
   * Resource could not be stopped (1206)
   * Resource is invalid state (1207)
